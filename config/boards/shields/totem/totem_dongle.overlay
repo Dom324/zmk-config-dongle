@@ -6,6 +6,19 @@
 
  #include "totem.dtsi"
 
+/ {
+    chosen {
+        zmk,battery-proxy = &battery_proxy;
+    };
+
+    battery_proxy: battery_proxy {
+        compatible = "zmk,battery-proxy";
+        dongle { hidden; };   /* no battery sensor on the dongle, hide its part */
+        left { };
+        right { };
+    };
+};
+
  &kscan0 {
      col-gpios
          = <&xiao_d 8 GPIO_ACTIVE_HIGH>
