@@ -66,10 +66,10 @@
         Base {
             display-name = "Base";
             bindings = <
-              &kp Q         &kp W           &kp F           &kp P           &kp B               &kp J       &kp L           &kp U           &kp Y           &kp SEMICOLON
+              &kp Q         &kp W           &kp F           &kp P           &kp B               &kp J       &kp L           &kp U           &kp Y           &kp BSPC
               &kp A         &kp R           &kp S           &kp T           &kp G               &kp M       &kp N           &kp E           &kp I           &kp O
 &kp TAB       &kp Z         &kp X           &kp C           &kp D           &kp V               &kp K       &kp H           &kp COMMA       &kp DOT         &kp COLON       &kp RET
-                                            &sl Sym         &sl Nav         &sk LSHIFT          &kp ESCAPE  &kp SPACE       &kp BSPC
+                                            &sl Sym         &sl Nav         &sk LSHIFT          &kp ESCAPE  &kp SPACE       &key_repeat
             >;
         };
 
@@ -79,17 +79,17 @@
               &kp TILDE     &trans          &kp UP_ARROW    &trans          &kp LBRC            &kp N6      &kp N7          &kp N8          &kp N9          &kp N0
               &sk LGUI      &sk LALT        &sk LCTRL       &sk LSHIFT      &kp LBKT            &trans      &kp LEFT        &kp DOWN        &kp UP          &kp RIGHT
 &kp TAB       &kp LEFT_WIN  &kp MINUS       &trans          &kp PLUS        &kp LPAR            &kp N1      &kp N2          &kp N3          &kp N4          &kp N5          &kp RET
-                                            &sl Sym         &sl Nav         &sk LSHIFT          &to Base    &kp SPACE       &kp BSPC
+                                            &sl Sym         &sl Nav         &sk LSHIFT          &to Base    &kp SPACE       &key_repeat
             >;
         };
 
         Sym {
             display-name = "Sym";
             bindings = <
-              &kp FSLH      &kp AMPERSAND   &kp AT          &kp LT          &kp LPAR            &kp RPAR    &kp GT          &kp UNDER       &kp TILDE       &trans
+              &kp FSLH      &kp AMPERSAND   &kp AT          &kp LT          &kp LPAR            &kp RPAR    &kp GT          &kp UNDER       &kp TILDE       &kp SEMICOLON
               &kp PERCENT   &kp PIPE        &kp HASH        &kp QMARK       &kp LBRC            &kp RBRC    &kp SQT         &kp MINUS       &kp KP_ASTERISK &kp EQUAL
 &kp TAB       &kp BSLH      &kp CARET       &kp DOLLAR      &kp EXCL        &kp LBKT            &kp RBKT    &kp DQT         &kp PLUS        &kp GRAVE       &trans          &kp RET
-                                            &sl Sym         &sl Nav         &sk LSHIFT          &to Base    &kp SPACE       &kp BSPC
+                                            &sl Sym         &sl Nav         &sk LSHIFT          &to Base    &kp SPACE       &key_repeat
             >;
         };
 
@@ -99,7 +99,7 @@
               &kp Q         &kp F           &kp UP          &kp E           &kp B               &kp J       &kp L           &kp U           &kp Y           &kp SEMICOLON
               &kp R         &kp LEFT        &kp DOWN        &kp RIGHT       &kp G               &kp M       &kp N           &kp E           &kp I           &kp O
 &trans        &kp R         &kp G           &kp U           &kp H           &kp O               &kp K       &kp H           &kp COMMA       &kp DOT         &kp COLON       &kp FSLH
-                                            &sl Sym         &kp SPACE       &sk ESCAPE          &to Base    &kp SPACE       &kp BSPC
+                                            &sl Sym         &sl Nav         &sk LSHIFT          &to Base    &kp SPACE       &key_repeat
             >;
         };
 
@@ -109,7 +109,7 @@
               &kp F1        &kp F2          &kp F3          &kp F4          &kp F5              &kp F6       &kp F7          &kp F8          &kp F9          &kp F10
               &out OUT_USB  &out OUT_BLE    &kp PRINTSCREEN &studio_unlock  &kp C_VOL_UP        &kp C_BRI_UP &trans         &bootloader     &sys_reset      &trans
 &trans        &bt BT_CLR    &bt BT_NXT      &bt BT_PRV      &trans          &kp C_VOL_DN        &kp C_BRI_DN &trans         &trans          &trans          &trans          &trans
-                                            &sl Sym         &sl Nav         &sk LSHIFT          &to Base     &kp SPACE       &kp BSPC
+                                            &sl Sym         &sl Nav         &sk LSHIFT          &to Base     &kp SPACE       &key_repeat
             >;
         };
     };
